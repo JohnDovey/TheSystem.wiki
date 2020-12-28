@@ -9,4 +9,4 @@ Documentation of the software and story aspects.
 
 == Software ==
 * System [[Initialisation]]
-* [Menu Structure]
+* [[Menu Structure]]
